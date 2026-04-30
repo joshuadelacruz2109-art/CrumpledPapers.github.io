@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crumpled Papers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">📋</div>
+            <ul class="nav-menu">
+                <li><a href="#show">Show</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-wrapper">
+            <div class="features-left">
+                <div class="features-container">
+                    <button class="carousel-btn prev">❮</button>
+                    <div class="carousel-content">
+                        <div class="feature-item">
+                            <div class="feature-image"></div>
+                            <p class="feature-text">Scroll</p>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next">❯</button>
+                </div>
+                <div class="carousel-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <div class="features-footer">
+                    <button class="socials-btn">SOCIALS</button>
+                    <a href="#" class="read-btn">Read Now!!</a>
+                </div>
+            </div>
+            <div class="features-right">
+                <div class="features-content-box"></div>
+            </div>
+    </section>
+
+    <!-- New Updates Section -->
+    <section class="updates">
+        <h2>New Updates</h2>
+        <div class="updates-scroll-container" id="updatesContainer">
+            <div class="updates-grid">
+                <div class="update-card">
+                    <h3>Update 1</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 2</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 3</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 4</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 5</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 6</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 7</h3>
+                    <p>Content goes here</p>
+                </div>
+                <div class="update-card">
+                    <h3>Update 8</h3>
+                    <p>Content goes here</p>
+                </div>
+            </div>
+        </div>
+        <button class="show-more-btn" id="showMoreBtn">Show More</button>
+    </section>
+
+    <!-- Extras Section -->
+    <section class="extras">
+        <h2>Extras</h2>
+        <div class="extras-grid">
+            <div class="extra-box">
+                <div class="extra-image"></div>
+                <div class="extra-content">
+                    <h4>Extra Item</h4>
+                    <p>Description here</p>
+                </div>
+            </div>
+            <div class="extra-box">
+                <div class="extra-image"></div>
+                <div class="extra-content">
+                    <h4>Extra Item</h4>
+                    <p>Description here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Contact Section -->
+    <footer class="social-contact">
+        <h2>Join now!!</h2>
+        <h3>Social Contact</h3>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+            <a href="#">Discord</a>
+            <a href="#">Email</a>
+        </div>
+    </footer>
+</body>
+
+<script>
+    const showMoreBtn = document.getElementById('showMoreBtn');
+    const updatesContainer = document.getElementById('updatesContainer');
+
+    showMoreBtn.addEventListener('click', function () {
+        updatesContainer.classList.toggle('expanded');
+        showMoreBtn.textContent = updatesContainer.classList.contains('expanded') ? 'Show Less' : 'Show More';
+    });
+</script>
+
+</html>
